@@ -309,7 +309,7 @@ const EVENT_SEEDS: EventSeed[] = [
     durationHours: 3,
     shortDescription:
       "The ISO returns to Emens for a program of Copland, Still and Dvořák.",
-    location: "Emens Auditorium, 1800 W Riverside Ave",
+    location: "Emens Auditorium, 1800 W Riverside Ave, Muncie",
     status: "active",
     area: "emens",
     department: "emens-auditorium",

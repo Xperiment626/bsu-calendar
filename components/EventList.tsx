@@ -150,8 +150,8 @@ export const EventList = (): React.JSX.Element => {
         <Box>
           <Heading size="lg">Calendar &amp; Events</Heading>
           <Text fontSize="sm" color="chakra-subtle-text" mt="1">
-            Create and update university events. Items are written to
-            Data/Calendar/Events.
+            Create and update Ball State University events. Items are written
+            to Data/Calendar/Events.
           </Text>
         </Box>
         <Button as={NextLink} href="/events/new" colorScheme="purple">

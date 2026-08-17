@@ -84,13 +84,17 @@ export const templateIdToEventType = (
  * The <Site> segment of /sitecore/content/<Site>/Data/Calendar/...
  * See OPEN_QUESTIONS.md #2.
  *
- * In mock mode this falls back to a plainly fictional name so the path
- * preview is demonstrable - the mock's calendars and GUIDs are fictional
- * too, and nothing there is ever sent to Sitecore. In marketplace mode there
- * is no fallback: an unset site name stays TODO_UNVERIFIED, which blocks
- * writes rather than guessing at a real content path.
+ * In mock mode this falls back to a stand-in so the path preview is
+ * demonstrable - the mock's calendars and GUIDs are fictional too, and
+ * nothing there is ever sent to Sitecore. In marketplace mode there is no
+ * fallback: an unset site name stays TODO_UNVERIFIED, which blocks writes
+ * rather than guessing at a real content path.
+ *
+ * "BallState" is a plausible-looking placeholder, NOT a confirmed value. The
+ * real site name is still unknown - see OPEN_QUESTIONS.md #2 - and setting
+ * NEXT_PUBLIC_SITE_NAME overrides this everywhere.
  */
-export const MOCK_SITE_NAME = "MockUniversity";
+export const MOCK_SITE_NAME = "BallState";
 
 export const SITE_NAME =
   process.env.NEXT_PUBLIC_SITE_NAME ??

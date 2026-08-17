@@ -6,7 +6,7 @@ import { Providers } from "./providers";
 export const metadata: Metadata = {
   title: "Calendar & Events",
   description:
-    "Create and manage university calendar events in Sitecore XM Cloud.",
+    "Create and manage Ball State University calendar events in Sitecore XM Cloud.",
 };
 
 export const viewport: Viewport = {

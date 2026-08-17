@@ -42,8 +42,10 @@ query returns nothing and every write targets a non-existent branch.
 
 **Supply via:** `NEXT_PUBLIC_SITE_NAME`.
 
-**Note:** in mock mode only, falls back to the plainly fictional
-`MockUniversity` so the path preview is demonstrable.
+**Note:** in mock mode only, falls back to `BallState` so the path preview is
+demonstrable. That is a placeholder chosen to look plausible for Ball State
+University, **not** a confirmed site name — it has never been checked against
+the instance.
 
 ---
 
