@@ -1,0 +1,35 @@
+{
+  "name": "bsu-calendar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sitecore XM Cloud Marketplace app - Calendar & Events POC",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chakra-ui/next-js": "^2.4.2",
+    "@chakra-ui/react": "2.10.10",
+    "@chakra-ui/styled-system": "2.12.5",
+    "@chakra-ui/theme-tools": "2.2.10",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@sitecore-marketplace-sdk/client": "^0.3.6",
+    "@sitecore-marketplace-sdk/xmc": "^0.4.2",
+    "@sitecore/blok-theme": "^1.1.18",
+    "framer-motion": "^11.18.2",
+    "next": "^15.4.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@chakra-ui/cli": "2.5.8",
+    "@types/node": "^24.2.0",
+    "@types/react": "19.1.9",
+    "@types/react-dom": "19.1.7",
+    "typescript": "5.9.2"
+  }
+}
